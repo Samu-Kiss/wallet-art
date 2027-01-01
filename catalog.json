@@ -1,0 +1,122 @@
+{
+  "banners/base-curvas.png": {
+    "family": "Base",
+    "label": "Filas en curva",
+    "archive": false
+  },
+  "banners/staff-ilustrado-v4.png": {
+    "family": "Staff",
+    "label": "Auditorio · v4",
+    "archive": false
+  },
+  "banners/staff-v5.png": {
+    "family": "Staff",
+    "label": "Ovejita · v5",
+    "archive": false
+  },
+  "banners/minimal-v4.png": {
+    "family": "Minimal",
+    "label": "Haces · v4",
+    "archive": false
+  },
+  "logos/base-logo-transparente.png": {
+    "family": "Base",
+    "label": "Su Presencia · Transparente",
+    "archive": false
+  },
+  "logos/base-logo.png": {
+    "family": "Base",
+    "label": "Su Presencia · Con fondo",
+    "archive": false
+  },
+  "logos/staff-solo-logo-transparente.png": {
+    "family": "Staff",
+    "label": "STAFF · Transparente",
+    "archive": false
+  },
+  "logos/staff-solo-logo.png": {
+    "family": "Staff",
+    "label": "STAFF · Con fondo",
+    "archive": false
+  },
+  "logos/staff-camiseta-logo-transparente.png": {
+    "family": "Staff",
+    "label": "Camiseta · Transparente",
+    "archive": false
+  },
+  "logos/staff-camiseta-logo.png": {
+    "family": "Staff",
+    "label": "Camiseta · Con fondo",
+    "archive": false
+  },
+  "logos/staff-logo-transparente.png": {
+    "family": "Staff",
+    "label": "Ovejita · Transparente",
+    "archive": false
+  },
+  "logos/staff-logo.png": {
+    "family": "Staff",
+    "label": "Ovejita · Con fondo",
+    "archive": false
+  },
+  "logos/minimal-logo-transparente.png": {
+    "family": "Minimal",
+    "label": "Destello · Transparente",
+    "archive": false
+  },
+  "logos/minimal-logo.png": {
+    "family": "Minimal",
+    "label": "Destello · Con fondo",
+    "archive": false
+  },
+  "logos/haces-logo-transparente.png": {
+    "family": "Minimal",
+    "label": "Tres haces · Transparente",
+    "archive": false
+  },
+  "banners/base-auditorio.png": {
+    "family": "Base",
+    "label": "Auditorio en gris",
+    "archive": true
+  },
+  "banners/staff-ilustrado-v3.png": {
+    "family": "Staff",
+    "label": "Auditorio · v3",
+    "archive": true
+  },
+  "banners/staff-ilustrado-v2.png": {
+    "family": "Staff",
+    "label": "Auditorio · v2",
+    "archive": true
+  },
+  "banners/staff-ilustrado.png": {
+    "family": "Staff",
+    "label": "Auditorio · v1",
+    "archive": true
+  },
+  "banners/staff-v4.png": {
+    "family": "Staff",
+    "label": "Ovejita · v4",
+    "archive": true
+  },
+  "banners/staff-v3.png": {
+    "family": "Staff",
+    "label": "Ovejita · v3",
+    "archive": true
+  },
+  "banners/staff.png": {
+    "family": "Staff",
+    "label": "Ovejita · v1",
+    "archive": true
+  },
+  "banners/minimal-v3.png": {
+    "family": "Minimal",
+    "label": "Haces · v3",
+    "archive": true
+  },
+  "banners/minimal.png": {
+    "family": "Minimal",
+    "label": "Haces · v1",
+    "archive": true
+  }
+}
