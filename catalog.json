@@ -1,4 +1,9 @@
 {
+  "banners/base-atardecer.png": {
+    "family": "Base",
+    "label": "Fachada · Atardecer",
+    "archive": false
+  },
   "banners/staff-ilustrado-v6.png": {
     "family": "Staff",
     "label": "Auditorio · Cabina FOH · v6",
@@ -29,6 +34,11 @@
     "label": "Haces · v4",
     "archive": false
   },
+  "logos/base-logo-negro.png": {
+    "family": "Base",
+    "label": "Su Presencia · Negro transparente",
+    "archive": false
+  },
   "logos/base-logo-transparente.png": {
     "family": "Base",
     "label": "Su Presencia · Transparente sobre blanco",
@@ -37,6 +47,11 @@
   "logos/base-logo.png": {
     "family": "Base",
     "label": "Su Presencia · Con fondo",
+    "archive": false
+  },
+  "logos/staff-solo-logo-negro.png": {
+    "family": "Staff",
+    "label": "STAFF · Negro transparente",
     "archive": false
   },
   "logos/staff-solo-logo-transparente.png": {
@@ -49,6 +64,11 @@
     "label": "STAFF · Con fondo",
     "archive": false
   },
+  "logos/staff-camiseta-logo-negro.png": {
+    "family": "Staff",
+    "label": "Camiseta · Negro transparente",
+    "archive": false
+  },
   "logos/staff-camiseta-logo-transparente.png": {
     "family": "Staff",
     "label": "Camiseta · Transparente sobre blanco",
@@ -57,6 +77,11 @@
   "logos/staff-camiseta-logo.png": {
     "family": "Staff",
     "label": "Camiseta · Con fondo",
+    "archive": false
+  },
+  "logos/staff-logo-negro.png": {
+    "family": "Staff",
+    "label": "Ovejita · Negro transparente",
     "archive": false
   },
   "logos/staff-logo-transparente.png": {
@@ -69,6 +94,11 @@
     "label": "Ovejita · Con fondo",
     "archive": false
   },
+  "logos/minimal-logo-negro.png": {
+    "family": "Minimal",
+    "label": "Destello · Negro transparente",
+    "archive": false
+  },
   "logos/minimal-logo-transparente.png": {
     "family": "Minimal",
     "label": "Destello · Transparente sobre blanco",
@@ -77,6 +107,11 @@
   "logos/minimal-logo.png": {
     "family": "Minimal",
     "label": "Destello · Con fondo",
+    "archive": false
+  },
+  "logos/haces-logo-negro.png": {
+    "family": "Minimal",
+    "label": "Tres haces · Negro transparente",
     "archive": false
   },
   "logos/haces-logo-transparente.png": {
