@@ -1,4 +1,9 @@
 {
+  "banners/base-torre-atardecer.png": {
+    "family": "Base",
+    "label": "Torre · Atardecer",
+    "archive": false
+  },
   "banners/base-atardecer.png": {
     "family": "Base",
     "label": "Fachada · Atardecer",
