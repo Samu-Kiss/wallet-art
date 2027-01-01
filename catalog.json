@@ -1,4 +1,9 @@
 {
+  "banners/base-torre-contrapicado.png": {
+    "family": "Base",
+    "label": "Torre · Contrapicado",
+    "archive": false
+  },
   "banners/base-torre-manana.png": {
     "family": "Base",
     "label": "Torre · Mañana",
