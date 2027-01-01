@@ -26,7 +26,7 @@
   },
   "logos/base-logo-transparente.png": {
     "family": "Base",
-    "label": "Su Presencia · Transparente",
+    "label": "Su Presencia · Transparente sobre blanco",
     "archive": false
   },
   "logos/base-logo.png": {
@@ -36,7 +36,7 @@
   },
   "logos/staff-solo-logo-transparente.png": {
     "family": "Staff",
-    "label": "STAFF · Transparente",
+    "label": "STAFF · Transparente sobre blanco",
     "archive": false
   },
   "logos/staff-solo-logo.png": {
@@ -46,7 +46,7 @@
   },
   "logos/staff-camiseta-logo-transparente.png": {
     "family": "Staff",
-    "label": "Camiseta · Transparente",
+    "label": "Camiseta · Transparente sobre blanco",
     "archive": false
   },
   "logos/staff-camiseta-logo.png": {
@@ -56,7 +56,7 @@
   },
   "logos/staff-logo-transparente.png": {
     "family": "Staff",
-    "label": "Ovejita · Transparente",
+    "label": "Ovejita · Transparente sobre blanco",
     "archive": false
   },
   "logos/staff-logo.png": {
@@ -66,7 +66,7 @@
   },
   "logos/minimal-logo-transparente.png": {
     "family": "Minimal",
-    "label": "Destello · Transparente",
+    "label": "Destello · Transparente sobre blanco",
     "archive": false
   },
   "logos/minimal-logo.png": {
@@ -76,7 +76,7 @@
   },
   "logos/haces-logo-transparente.png": {
     "family": "Minimal",
-    "label": "Tres haces · Transparente",
+    "label": "Tres haces · Transparente sobre blanco",
     "archive": false
   },
   "banners/base-auditorio.png": {
