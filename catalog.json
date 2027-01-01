@@ -1,4 +1,34 @@
 {
+  "logos/javeriana-sello-dorado.png": {
+    "family": "Javeriana",
+    "label": "Sello · Dorado y negro",
+    "archive": false
+  },
+  "logos/javeriana-sello-azul.png": {
+    "family": "Javeriana",
+    "label": "Sello · Azul y blanco",
+    "archive": false
+  },
+  "logos/javeriana-sello-negro.png": {
+    "family": "Javeriana",
+    "label": "Sello · Negro y blanco",
+    "archive": false
+  },
+  "logos/javeriana-sello-azul-transparente.png": {
+    "family": "Javeriana",
+    "label": "Sello · Azul transparente",
+    "archive": false
+  },
+  "logos/javeriana-sello-negro-transparente.png": {
+    "family": "Javeriana",
+    "label": "Sello · Negro transparente",
+    "archive": false
+  },
+  "logos/javeriana-sello-blanco-transparente.png": {
+    "family": "Javeriana",
+    "label": "Sello · Blanco transparente · Fondo oscuro",
+    "archive": false
+  },
   "logos/javeriana-compacto-azul.png": {
     "family": "Javeriana",
     "label": "Compacto · Azul transparente",
