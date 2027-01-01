@@ -1,4 +1,19 @@
 {
+  "banners/javeriana-terraza.png": {
+    "family": "Javeriana",
+    "label": "Terraza · Hora azul",
+    "archive": false
+  },
+  "banners/javeriana-vertice.png": {
+    "family": "Javeriana",
+    "label": "Fachada · Vértice",
+    "archive": false
+  },
+  "banners/javeriana-escalera.png": {
+    "family": "Javeriana",
+    "label": "Escalera · Terracota",
+    "archive": false
+  },
   "logos/javeriana-sello-dorado.png": {
     "family": "Javeriana",
     "label": "Sello · Dorado y negro",
