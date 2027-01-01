@@ -1,4 +1,9 @@
 {
+  "banners/base-torre-cielo-azul.png": {
+    "family": "Base",
+    "label": "Torre · Cielo azul",
+    "archive": false
+  },
   "banners/base-torre-hora-azul.png": {
     "family": "Base",
     "label": "Torre · Hora azul",
