@@ -1,8 +1,13 @@
 {
+  "banners/staff-ilustrado-v6.png": {
+    "family": "Staff",
+    "label": "Auditorio · Cabina FOH · v6",
+    "archive": false
+  },
   "banners/staff-ilustrado-v5.png": {
     "family": "Staff",
     "label": "Auditorio · Cabina FOH · v5",
-    "archive": false
+    "archive": true
   },
   "banners/base-curvas.png": {
     "family": "Base",
