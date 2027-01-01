@@ -1,4 +1,54 @@
 {
+  "logos/javeriana-compacto-azul.png": {
+    "family": "Javeriana",
+    "label": "Compacto · Azul transparente",
+    "archive": false
+  },
+  "logos/javeriana-compacto-negro.png": {
+    "family": "Javeriana",
+    "label": "Compacto · Negro transparente",
+    "archive": false
+  },
+  "logos/javeriana-compacto-blanco.png": {
+    "family": "Javeriana",
+    "label": "Compacto · Blanco transparente · Para fondo oscuro",
+    "archive": false
+  },
+  "logos/javeriana-compacto-fondo-azul.png": {
+    "family": "Javeriana",
+    "label": "Compacto · Blanco sobre azul",
+    "archive": false
+  },
+  "logos/javeriana-compacto-fondo-blanco.png": {
+    "family": "Javeriana",
+    "label": "Compacto · Azul sobre blanco",
+    "archive": false
+  },
+  "logos/javeriana-horizontal-azul.png": {
+    "family": "Javeriana",
+    "label": "Horizontal · Azul transparente",
+    "archive": false
+  },
+  "logos/javeriana-horizontal-negro.png": {
+    "family": "Javeriana",
+    "label": "Horizontal · Negro transparente",
+    "archive": false
+  },
+  "logos/javeriana-horizontal-blanco.png": {
+    "family": "Javeriana",
+    "label": "Horizontal · Blanco transparente · Para fondo oscuro",
+    "archive": false
+  },
+  "logos/javeriana-horizontal-fondo-azul.png": {
+    "family": "Javeriana",
+    "label": "Horizontal · Blanco sobre azul",
+    "archive": false
+  },
+  "logos/javeriana-horizontal-fondo-blanco.png": {
+    "family": "Javeriana",
+    "label": "Horizontal · Azul sobre blanco",
+    "archive": false
+  },
   "banners/base-torre-contrapicado.png": {
     "family": "Base",
     "label": "Torre · Contrapicado",
