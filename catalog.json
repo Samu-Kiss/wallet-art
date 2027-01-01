@@ -1,4 +1,9 @@
 {
+  "banners/base-torre-manana.png": {
+    "family": "Base",
+    "label": "Torre · Mañana",
+    "archive": false
+  },
   "banners/base-torre-cielo-azul.png": {
     "family": "Base",
     "label": "Torre · Cielo azul",
